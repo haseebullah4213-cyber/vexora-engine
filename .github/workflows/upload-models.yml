@@ -31,4 +31,4 @@ jobs:
           curl -fL -o ggml-small-q5_1.bin "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-small-q5_1.bin"
           curl -fL -o ggml-large-v3-turbo-q5_0.bin "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-large-v3-turbo-q5_0.bin"
           sha256sum *.onnx *.bin > sha256.txt
-          gh release upload models-v1 *.onnx *.bin sha256.txt --clobber
+                    gh release upload models-v1 *.onnx *.bin sha256.txt --clobber -R ${{ github.repository }}
