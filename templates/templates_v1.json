@@ -1,1 +1,1295 @@
-{}
+{
+  "version": 3,
+  "minAppVersion": 1,
+  "updatedAt": "2026-12-23",
+  "templates": [
+    {
+      "id": 9001,
+      "name": "2027 Imperial Gold",
+      "cls": "n_ny27",
+      "desc": "Cinema gold grade, 3-2-1 countdown & poetic New Year drop",
+      "hot": true,
+      "isNew": true,
+      "c1": "#FACC15",
+      "c2": "#EC4899",
+      "glyph": "✦",
+      "bpm": 128,
+      "overlayPng": "https://raw.githubusercontent.com/haseebullah4213-cyber/vexora-engine/main/templates/pngs/tpl_9001.png",
+      "look": {
+        "contrast": 1.24,
+        "sat": 1.32,
+        "warm": 0.16,
+        "vig": 0.34,
+        "tint": "#FBBF24",
+        "tintAmt": 0.09
+      },
+      "textCards": [
+        {
+          "main": "3 • 2 • 1",
+          "sub": "COUNTDOWN • 2027",
+          "startFrac": 0.02,
+          "endFrac": 0.34,
+          "style": "gold",
+          "color": "#FEF3C7",
+          "accent": "#FACC15",
+          "pos": "center"
+        },
+        {
+          "main": "WELCOME 2027",
+          "sub": "THE GOLDEN ERA",
+          "startFrac": 0.36,
+          "endFrac": 0.66,
+          "style": "gold",
+          "color": "#FFFFFF",
+          "accent": "#F59E0B",
+          "pos": "center"
+        },
+        {
+          "main": "Naya saal, nayi roshni, naye khwab",
+          "sub": "Happy New Year 2027",
+          "startFrac": 0.68,
+          "endFrac": 0.97,
+          "style": "shayari",
+          "color": "#FEF3C7",
+          "accent": "#FACC15",
+          "pos": "lower"
+        }
+      ],
+      "shots": [
+        {
+          "srcMs": 1450,
+          "zoom": "snap",
+          "za": 0.22,
+          "zh": [
+            0.1,
+            0.55
+          ],
+          "shake": "impact",
+          "sa": 0.26,
+          "sh": [
+            0.1
+          ],
+          "flash": "tint",
+          "fh": [
+            0.1,
+            0.55
+          ],
+          "fs": 0.32,
+          "fRgb": "#FBBF24",
+          "fMs": 140,
+          "tin": "zoomIn",
+          "tinMs": 140,
+          "tout": "whipL",
+          "toutMs": 130,
+          "spd": [
+            {
+              "t": 0.0,
+              "v": 1.6
+            },
+            {
+              "t": 0.45,
+              "v": 0.52
+            },
+            {
+              "t": 1.0,
+              "v": 1.5
+            }
+          ]
+        },
+        {
+          "srcMs": 1250,
+          "zoom": "pulse",
+          "za": 0.16,
+          "zh": [
+            0.25,
+            0.72
+          ],
+          "shake": "pulse",
+          "sa": 0.18,
+          "sh": [
+            0.72
+          ],
+          "flash": "white",
+          "fh": [
+            0.25
+          ],
+          "fs": 0.26,
+          "fMs": 110,
+          "tin": "whipR",
+          "tinMs": 120,
+          "tout": "zoomIn",
+          "toutMs": 140,
+          "spd": [
+            {
+              "t": 0.0,
+              "v": 1.3
+            },
+            {
+              "t": 0.6,
+              "v": 0.6
+            },
+            {
+              "t": 1.0,
+              "v": 1.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9002,
+      "name": "Cyber Tokyo 2027",
+      "cls": "n_ai27",
+      "desc": "Hyper teal-violet cyber grade with RGB glitch cuts & HUD",
+      "hot": true,
+      "isNew": true,
+      "c1": "#22D3EE",
+      "c2": "#8B5CF6",
+      "glyph": "◈",
+      "bpm": 134,
+      "overlayPng": "https://raw.githubusercontent.com/haseebullah4213-cyber/vexora-engine/main/templates/pngs/tpl_9002.png",
+      "look": {
+        "contrast": 1.28,
+        "sat": 1.4,
+        "warm": -0.18,
+        "vig": 0.4,
+        "tint": "#22D3EE",
+        "tintAmt": 0.11
+      },
+      "textCards": [
+        {
+          "main": "SYS.2027 // ONLINE",
+          "sub": "NEURAL OVERDRIVE",
+          "startFrac": 0.02,
+          "endFrac": 0.36,
+          "style": "hud",
+          "color": "#22D3EE",
+          "accent": "#8B5CF6",
+          "pos": "top"
+        },
+        {
+          "main": "CYBER TOKYO",
+          "sub": "MIDNIGHT EDITION",
+          "startFrac": 0.38,
+          "endFrac": 0.68,
+          "style": "neon",
+          "color": "#FFFFFF",
+          "accent": "#22D3EE",
+          "pos": "center"
+        },
+        {
+          "main": "Andhere mein apni roshni khud bano",
+          "sub": "Future 2027",
+          "startFrac": 0.7,
+          "endFrac": 0.97,
+          "style": "shayari",
+          "color": "#FFFFFF",
+          "accent": "#A855F7",
+          "pos": "lower"
+        }
+      ],
+      "shots": [
+        {
+          "srcMs": 1250,
+          "zoom": "pulse",
+          "za": 0.2,
+          "zh": [
+            0.2,
+            0.65
+          ],
+          "glitch": "RGB",
+          "ga": 0.48,
+          "gh": [
+            0.2,
+            0.65
+          ],
+          "gMs": 160,
+          "flash": "tint",
+          "fh": [
+            0.65
+          ],
+          "fs": 0.28,
+          "fRgb": "#22D3EE",
+          "fMs": 120,
+          "tin": "rgb",
+          "tinMs": 120,
+          "tout": "glitch",
+          "toutMs": 130,
+          "spd": [
+            {
+              "t": 0.0,
+              "v": 1.7
+            },
+            {
+              "t": 0.5,
+              "v": 0.48
+            },
+            {
+              "t": 1.0,
+              "v": 1.6
+            }
+          ]
+        },
+        {
+          "srcMs": 1100,
+          "zoom": "crash",
+          "za": 0.24,
+          "zh": [
+            0.15
+          ],
+          "shake": "whip",
+          "sa": 0.24,
+          "sh": [
+            0.15
+          ],
+          "glitch": "digital",
+          "ga": 0.42,
+          "gh": [
+            0.5
+          ],
+          "gMs": 150,
+          "tin": "zoomOut",
+          "tinMs": 120,
+          "tout": "rgb",
+          "toutMs": 120
+        }
+      ]
+    },
+    {
+      "id": 9003,
+      "name": "Velvet Mohabbat",
+      "cls": "n_cul27",
+      "desc": "Warm romantic amber grade with deep Urdu poetry & slow flow",
+      "hot": true,
+      "isNew": true,
+      "c1": "#F59E0B",
+      "c2": "#FB7185",
+      "glyph": "♡",
+      "bpm": 92,
+      "overlayPng": "https://raw.githubusercontent.com/haseebullah4213-cyber/vexora-engine/main/templates/pngs/tpl_9003.png",
+      "look": {
+        "contrast": 1.15,
+        "sat": 1.18,
+        "warm": 0.18,
+        "vig": 0.34,
+        "tint": "#FDE68A",
+        "tintAmt": 0.08
+      },
+      "textCards": [
+        {
+          "main": "Waqt guzar jata hai, yaadein reh jati hain",
+          "sub": "Dil Ki Baat",
+          "startFrac": 0.04,
+          "endFrac": 0.5,
+          "style": "shayari",
+          "color": "#FEF3C7",
+          "accent": "#F59E0B",
+          "pos": "lower"
+        },
+        {
+          "main": "Kuch log zindagi mein sukoon ban jate hain",
+          "sub": "Forever • 2027",
+          "startFrac": 0.52,
+          "endFrac": 0.96,
+          "style": "shayari",
+          "color": "#FFFFFF",
+          "accent": "#FB7185",
+          "pos": "lower"
+        }
+      ],
+      "shots": [
+        {
+          "srcMs": 1900,
+          "zoom": "in",
+          "za": 0.11,
+          "flash": "tint",
+          "fh": [
+            0.45
+          ],
+          "fs": 0.18,
+          "fRgb": "#FDE68A",
+          "fMs": 240,
+          "tin": "fade",
+          "tinMs": 280,
+          "tout": "fade",
+          "toutMs": 260,
+          "spd": [
+            {
+              "t": 0.0,
+              "v": 0.72
+            },
+            {
+              "t": 0.65,
+              "v": 0.55
+            },
+            {
+              "t": 1.0,
+              "v": 0.95
+            }
+          ]
+        },
+        {
+          "srcMs": 1800,
+          "zoom": "out",
+          "za": 0.1,
+          "blur": 6.0,
+          "tin": "fade",
+          "tinMs": 240,
+          "tout": "dip",
+          "toutMs": 320,
+          "spd": [
+            {
+              "t": 0.0,
+              "v": 0.85
+            },
+            {
+              "t": 0.5,
+              "v": 0.58
+            },
+            {
+              "t": 1.0,
+              "v": 0.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9004,
+      "name": "3-Second Viral Hook",
+      "cls": "n_vir27",
+      "desc": "High-retention pop colors with instant beat punch & hook pill",
+      "hot": true,
+      "isNew": true,
+      "c1": "#FB7185",
+      "c2": "#F97316",
+      "glyph": "⚡",
+      "bpm": 130,
+      "overlayPng": "",
+      "look": {
+        "contrast": 1.22,
+        "sat": 1.34,
+        "warm": 0.06,
+        "vig": 0.24,
+        "tint": "#FB7185",
+        "tintAmt": 0.05
+      },
+      "textCards": [
+        {
+          "main": "WAIT FOR IT...",
+          "sub": "DON'T SCROLL",
+          "startFrac": 0.02,
+          "endFrac": 0.36,
+          "style": "hook",
+          "color": "#FFFFFF",
+          "accent": "#FB7185",
+          "pos": "center"
+        },
+        {
+          "main": "WATCH TILL END",
+          "sub": "10 / 10 VIBE",
+          "startFrac": 0.38,
+          "endFrac": 0.72,
+          "style": "hook",
+          "color": "#FFFFFF",
+          "accent": "#FACC15",
+          "pos": "top"
+        },
+        {
+          "main": "PURE PERFECTION",
+          "sub": "Rate this 1–10",
+          "startFrac": 0.74,
+          "endFrac": 0.97,
+          "style": "gold",
+          "color": "#FFFFFF",
+          "accent": "#F97316",
+          "pos": "lower"
+        }
+      ],
+      "shots": [
+        {
+          "srcMs": 1150,
+          "zoom": "punch",
+          "za": 0.24,
+          "zh": [
+            0.1,
+            0.55
+          ],
+          "shake": "impact",
+          "sa": 0.26,
+          "sh": [
+            0.1
+          ],
+          "flash": "white",
+          "fh": [
+            0.1
+          ],
+          "fs": 0.36,
+          "fMs": 95,
+          "tin": "zoomIn",
+          "tinMs": 100,
+          "tout": "whipL",
+          "toutMs": 100,
+          "spd": [
+            {
+              "t": 0.0,
+              "v": 1.9
+            },
+            {
+              "t": 0.45,
+              "v": 0.5
+            },
+            {
+              "t": 1.0,
+              "v": 1.8
+            }
+          ]
+        },
+        {
+          "srcMs": 1050,
+          "zoom": "snap",
+          "za": 0.22,
+          "zh": [
+            0.3
+          ],
+          "glitch": "RGB",
+          "ga": 0.35,
+          "gh": [
+            0.3
+          ],
+          "gMs": 110,
+          "tin": "whipR",
+          "tinMs": 100,
+          "tout": "spin",
+          "toutMs": 130
+        }
+      ]
+    },
+    {
+      "id": 9005,
+      "name": "Leica Noir 2027",
+      "cls": "n_lux27",
+      "desc": "True silver-halide B&W contrast with minimal gallery typography",
+      "hot": false,
+      "isNew": true,
+      "c1": "#E2E8F0",
+      "c2": "#475569",
+      "glyph": "◐",
+      "bpm": 88,
+      "overlayPng": "",
+      "look": {
+        "contrast": 1.32,
+        "sat": 0.0,
+        "warm": 0.0,
+        "vig": 0.46,
+        "tint": "#FFFFFF",
+        "tintAmt": 0.0
+      },
+      "textCards": [
+        {
+          "main": "MONOCHROME",
+          "sub": "ISSUE NO. 27",
+          "startFrac": 0.05,
+          "endFrac": 0.48,
+          "style": "cinema",
+          "color": "#FFFFFF",
+          "accent": "#E2E8F0",
+          "pos": "center"
+        },
+        {
+          "main": "Rang kam hon, magar ehsaas gehra",
+          "sub": "Leica Mood",
+          "startFrac": 0.5,
+          "endFrac": 0.96,
+          "style": "shayari",
+          "color": "#FFFFFF",
+          "accent": "#CBD5E1",
+          "pos": "lower"
+        }
+      ],
+      "shots": [
+        {
+          "srcMs": 1900,
+          "zoom": "in",
+          "za": 0.08,
+          "bw": 0.0,
+          "tin": "fade",
+          "tinMs": 320,
+          "tout": "fade",
+          "toutMs": 300,
+          "spd": [
+            {
+              "t": 0.0,
+              "v": 0.78
+            },
+            {
+              "t": 0.6,
+              "v": 0.58
+            },
+            {
+              "t": 1.0,
+              "v": 0.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9006,
+      "name": "Anamorphic Emerald",
+      "cls": "n_gam27",
+      "desc": "Pro esports emerald-cyan color punch with razor-sharp cuts",
+      "hot": true,
+      "isNew": true,
+      "c1": "#10B981",
+      "c2": "#3B82F6",
+      "glyph": "▶",
+      "bpm": 140,
+      "overlayPng": "https://raw.githubusercontent.com/haseebullah4213-cyber/vexora-engine/main/templates/pngs/tpl_9006.png",
+      "look": {
+        "contrast": 1.28,
+        "sat": 1.38,
+        "warm": -0.12,
+        "vig": 0.36,
+        "tint": "#10B981",
+        "tintAmt": 0.08
+      },
+      "textCards": [
+        {
+          "main": "CLUTCH MODE",
+          "sub": "1 VS ALL",
+          "startFrac": 0.02,
+          "endFrac": 0.4,
+          "style": "hud",
+          "color": "#10B981",
+          "accent": "#22D3EE",
+          "pos": "top"
+        },
+        {
+          "main": "UNSTOPPABLE",
+          "sub": "GG • 2027 PRO",
+          "startFrac": 0.42,
+          "endFrac": 0.96,
+          "style": "neon",
+          "color": "#FFFFFF",
+          "accent": "#10B981",
+          "pos": "center"
+        }
+      ],
+      "shots": [
+        {
+          "srcMs": 1000,
+          "zoom": "snap",
+          "za": 0.26,
+          "zh": [
+            0.2,
+            0.7
+          ],
+          "shake": "impact",
+          "sa": 0.3,
+          "sh": [
+            0.2,
+            0.7
+          ],
+          "flash": "tint",
+          "fh": [
+            0.2
+          ],
+          "fs": 0.3,
+          "fRgb": "#10B981",
+          "fMs": 95,
+          "glitch": "digital",
+          "ga": 0.38,
+          "gh": [
+            0.7
+          ],
+          "gMs": 110,
+          "tin": "zoomIn",
+          "tinMs": 90,
+          "tout": "rgb",
+          "toutMs": 95,
+          "spd": [
+            {
+              "t": 0.0,
+              "v": 2.0
+            },
+            {
+              "t": 0.4,
+              "v": 0.45
+            },
+            {
+              "t": 1.0,
+              "v": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9007,
+      "name": "Festival Mainstage 27",
+      "cls": "n_mus27",
+      "desc": "UV violet-magenta concert glow locked to 135 BPM bass drops",
+      "hot": true,
+      "isNew": true,
+      "c1": "#A855F7",
+      "c2": "#F43F5E",
+      "glyph": "♪",
+      "bpm": 135,
+      "overlayPng": "",
+      "look": {
+        "contrast": 1.24,
+        "sat": 1.44,
+        "warm": -0.06,
+        "vig": 0.42,
+        "tint": "#A855F7",
+        "tintAmt": 0.11
+      },
+      "textCards": [
+        {
+          "main": "VOLUME MAX",
+          "sub": "135 BPM DROP",
+          "startFrac": 0.03,
+          "endFrac": 0.42,
+          "style": "neon",
+          "color": "#FFFFFF",
+          "accent": "#F43F5E",
+          "pos": "top"
+        },
+        {
+          "main": "FEEL THE BASS",
+          "sub": "ONE NIGHT • INFINITE",
+          "startFrac": 0.44,
+          "endFrac": 0.96,
+          "style": "hook",
+          "color": "#FFFFFF",
+          "accent": "#A855F7",
+          "pos": "center"
+        }
+      ],
+      "shots": [
+        {
+          "srcMs": 1150,
+          "zoom": "punch",
+          "za": 0.24,
+          "zh": [
+            0.15,
+            0.55,
+            0.85
+          ],
+          "shake": "pulse",
+          "sa": 0.26,
+          "sh": [
+            0.15,
+            0.55
+          ],
+          "flash": "tint",
+          "fh": [
+            0.15,
+            0.55
+          ],
+          "fs": 0.34,
+          "fRgb": "#A855F7",
+          "fMs": 110,
+          "tin": "spin",
+          "tinMs": 120,
+          "tout": "rgb",
+          "toutMs": 110
+        }
+      ]
+    },
+    {
+      "id": 9008,
+      "name": "Eid-ul-Fitr Royal",
+      "cls": "n_cul27",
+      "desc": "Warm emerald-gold festive grade with Eid Mubarak calligraphy vibe",
+      "hot": true,
+      "isNew": true,
+      "c1": "#FACC15",
+      "c2": "#10B981",
+      "glyph": "☾",
+      "bpm": 108,
+      "overlayPng": "https://raw.githubusercontent.com/haseebullah4213-cyber/vexora-engine/main/templates/pngs/tpl_9008.png",
+      "look": {
+        "contrast": 1.18,
+        "sat": 1.28,
+        "warm": 0.16,
+        "vig": 0.3,
+        "tint": "#F59E0B",
+        "tintAmt": 0.09
+      },
+      "textCards": [
+        {
+          "main": "EID MUBARAK",
+          "sub": "✦ BLESSED DAY 2027 ✦",
+          "startFrac": 0.04,
+          "endFrac": 0.46,
+          "style": "gold",
+          "color": "#FEF3C7",
+          "accent": "#FACC15",
+          "pos": "center"
+        },
+        {
+          "main": "Chand ki roshni, dil ki khushi",
+          "sub": "Khushiyan hamesha saath rahein",
+          "startFrac": 0.48,
+          "endFrac": 0.96,
+          "style": "shayari",
+          "color": "#FFFFFF",
+          "accent": "#FACC15",
+          "pos": "lower"
+        }
+      ],
+      "shots": [
+        {
+          "srcMs": 1650,
+          "zoom": "pulse",
+          "za": 0.12,
+          "zh": [
+            0.35
+          ],
+          "flash": "tint",
+          "fh": [
+            0.35
+          ],
+          "fs": 0.22,
+          "fRgb": "#FDE68A",
+          "fMs": 200,
+          "tin": "fade",
+          "tinMs": 240,
+          "tout": "zoomIn",
+          "toutMs": 180,
+          "spd": [
+            {
+              "t": 0.0,
+              "v": 0.85
+            },
+            {
+              "t": 0.5,
+              "v": 0.58
+            },
+            {
+              "t": 1.0,
+              "v": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9009,
+      "name": "Shahi Barat Entry",
+      "cls": "c_wed",
+      "desc": "Royal crimson-gold wedding grade with slow-motion hero entry",
+      "hot": true,
+      "isNew": true,
+      "c1": "#F59E0B",
+      "c2": "#DC2626",
+      "glyph": "♛",
+      "bpm": 100,
+      "overlayPng": "",
+      "look": {
+        "contrast": 1.2,
+        "sat": 1.26,
+        "warm": 0.18,
+        "vig": 0.36,
+        "tint": "#D97706",
+        "tintAmt": 0.09
+      },
+      "textCards": [
+        {
+          "main": "THE ROYAL ENTRY",
+          "sub": "SHAHI BARAT",
+          "startFrac": 0.04,
+          "endFrac": 0.46,
+          "style": "gold",
+          "color": "#FACC15",
+          "accent": "#FEF3C7",
+          "pos": "center"
+        },
+        {
+          "main": "Shaam-e-muhabbat, yaadon ka safar",
+          "sub": "Mubarak",
+          "startFrac": 0.48,
+          "endFrac": 0.96,
+          "style": "shayari",
+          "color": "#FFFFFF",
+          "accent": "#F59E0B",
+          "pos": "lower"
+        }
+      ],
+      "shots": [
+        {
+          "srcMs": 1850,
+          "zoom": "in",
+          "za": 0.14,
+          "flash": "tint",
+          "fh": [
+            0.4
+          ],
+          "fs": 0.26,
+          "fRgb": "#FBBF24",
+          "fMs": 220,
+          "tin": "fade",
+          "tinMs": 280,
+          "tout": "fade",
+          "toutMs": 260,
+          "spd": [
+            {
+              "t": 0.0,
+              "v": 0.65
+            },
+            {
+              "t": 0.6,
+              "v": 0.48
+            },
+            {
+              "t": 1.0,
+              "v": 0.92
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9010,
+      "name": "Quiet Luxury 35mm",
+      "cls": "n_lux27",
+      "desc": "Creamy Kodak-inspired soft film look with editorial minimal titles",
+      "hot": false,
+      "isNew": true,
+      "c1": "#FDE68A",
+      "c2": "#92400E",
+      "glyph": "✧",
+      "bpm": 90,
+      "overlayPng": "https://raw.githubusercontent.com/haseebullah4213-cyber/vexora-engine/main/templates/pngs/tpl_9010.png",
+      "look": {
+        "contrast": 1.13,
+        "sat": 0.88,
+        "warm": 0.11,
+        "vig": 0.28,
+        "tint": "#FDE68A",
+        "tintAmt": 0.06
+      },
+      "textCards": [
+        {
+          "main": "QUIET LUXURY",
+          "sub": "LESS IS MORE",
+          "startFrac": 0.05,
+          "endFrac": 0.5,
+          "style": "minimal",
+          "color": "#FEF3C7",
+          "accent": "#FACC15",
+          "pos": "lower"
+        },
+        {
+          "main": "Saadgi mein hi asal khoobsurti hai",
+          "sub": "Editorial 2027",
+          "startFrac": 0.52,
+          "endFrac": 0.96,
+          "style": "shayari",
+          "color": "#FFFFFF",
+          "accent": "#FDE68A",
+          "pos": "lower"
+        }
+      ],
+      "shots": [
+        {
+          "srcMs": 1800,
+          "zoom": "in",
+          "za": 0.08,
+          "tin": "fade",
+          "tinMs": 300,
+          "tout": "fade",
+          "toutMs": 300,
+          "spd": [
+            {
+              "t": 0.0,
+              "v": 0.82
+            },
+            {
+              "t": 0.65,
+              "v": 0.68
+            },
+            {
+              "t": 1.0,
+              "v": 0.92
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9011,
+      "name": "Teal & Orange Travel",
+      "cls": "c_trv",
+      "desc": "Hollywood blockbuster teal-sky & warm-skin travel grade",
+      "hot": true,
+      "isNew": true,
+      "c1": "#0EA5E9",
+      "c2": "#F97316",
+      "glyph": "✈",
+      "bpm": 116,
+      "overlayPng": "",
+      "look": {
+        "contrast": 1.22,
+        "sat": 1.3,
+        "warm": 0.06,
+        "vig": 0.28,
+        "tint": "#0EA5E9",
+        "tintAmt": 0.06
+      },
+      "textCards": [
+        {
+          "main": "WANDERLUST",
+          "sub": "EXPLORE 2027",
+          "startFrac": 0.04,
+          "endFrac": 0.46,
+          "style": "cinema",
+          "color": "#FFFFFF",
+          "accent": "#22D3EE",
+          "pos": "center"
+        },
+        {
+          "main": "Safar khoobsurat hai manzil se bhi",
+          "sub": "Chase the sun",
+          "startFrac": 0.48,
+          "endFrac": 0.96,
+          "style": "shayari",
+          "color": "#FEF3C7",
+          "accent": "#F97316",
+          "pos": "lower"
+        }
+      ],
+      "shots": [
+        {
+          "srcMs": 1450,
+          "zoom": "inout",
+          "za": 0.14,
+          "flash": "white",
+          "fh": [
+            0.5
+          ],
+          "fs": 0.18,
+          "fMs": 120,
+          "tin": "whipL",
+          "tinMs": 150,
+          "tout": "whipR",
+          "toutMs": 150,
+          "spd": [
+            {
+              "t": 0.0,
+              "v": 1.4
+            },
+            {
+              "t": 0.5,
+              "v": 0.62
+            },
+            {
+              "t": 1.0,
+              "v": 1.35
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9012,
+      "name": "Attitude Boss Cut",
+      "cls": "n_vir27",
+      "desc": "Dark obsidian contrast, punch zooms & fearless attitude line",
+      "hot": true,
+      "isNew": true,
+      "c1": "#EF4444",
+      "c2": "#1E293B",
+      "glyph": "▲",
+      "bpm": 126,
+      "overlayPng": "",
+      "look": {
+        "contrast": 1.3,
+        "sat": 1.12,
+        "warm": -0.04,
+        "vig": 0.44,
+        "tint": "#DC2626",
+        "tintAmt": 0.05
+      },
+      "textCards": [
+        {
+          "main": "SILENCE.",
+          "sub": "THEN STRIKE.",
+          "startFrac": 0.03,
+          "endFrac": 0.44,
+          "style": "hook",
+          "color": "#FFFFFF",
+          "accent": "#EF4444",
+          "pos": "center"
+        },
+        {
+          "main": "Hum woh nahi jo bheed mein kho jayein",
+          "sub": "Different league",
+          "startFrac": 0.46,
+          "endFrac": 0.96,
+          "style": "shayari",
+          "color": "#FFFFFF",
+          "accent": "#F87171",
+          "pos": "lower"
+        }
+      ],
+      "shots": [
+        {
+          "srcMs": 1200,
+          "zoom": "crash",
+          "za": 0.25,
+          "zh": [
+            0.2
+          ],
+          "shake": "impact",
+          "sa": 0.28,
+          "sh": [
+            0.2
+          ],
+          "flash": "black",
+          "fh": [
+            0.55
+          ],
+          "fs": 0.45,
+          "fMs": 95,
+          "tin": "zoomIn",
+          "tinMs": 110,
+          "tout": "dip",
+          "toutMs": 120,
+          "spd": [
+            {
+              "t": 0.0,
+              "v": 1.8
+            },
+            {
+              "t": 0.45,
+              "v": 0.46
+            },
+            {
+              "t": 1.0,
+              "v": 1.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9013,
+      "name": "Ramadan Noor 2027",
+      "cls": "n_cul27",
+      "desc": "Peaceful golden dusk grade with spiritual calligraphy vibe",
+      "hot": false,
+      "isNew": true,
+      "c1": "#FDE68A",
+      "c2": "#0F766E",
+      "glyph": "✦",
+      "bpm": 84,
+      "overlayPng": "",
+      "look": {
+        "contrast": 1.12,
+        "sat": 1.1,
+        "warm": 0.14,
+        "vig": 0.32,
+        "tint": "#F59E0B",
+        "tintAmt": 0.08
+      },
+      "textCards": [
+        {
+          "main": "RAMADAN KAREEM",
+          "sub": "PEACE & BLESSINGS",
+          "startFrac": 0.04,
+          "endFrac": 0.48,
+          "style": "gold",
+          "color": "#FEF3C7",
+          "accent": "#FACC15",
+          "pos": "center"
+        },
+        {
+          "main": "Duaon mein asar, dil mein noor",
+          "sub": "Ramadan Mubarak 2027",
+          "startFrac": 0.5,
+          "endFrac": 0.96,
+          "style": "shayari",
+          "color": "#FFFFFF",
+          "accent": "#FDE68A",
+          "pos": "lower"
+        }
+      ],
+      "shots": [
+        {
+          "srcMs": 2000,
+          "zoom": "in",
+          "za": 0.08,
+          "tin": "fade",
+          "tinMs": 320,
+          "tout": "fade",
+          "toutMs": 320,
+          "spd": [
+            {
+              "t": 0.0,
+              "v": 0.72
+            },
+            {
+              "t": 0.6,
+              "v": 0.6
+            },
+            {
+              "t": 1.0,
+              "v": 0.85
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9014,
+      "name": "Prompt Glitch Lab",
+      "cls": "n_ai27",
+      "desc": "Digital distortion matrix with typewriter AI prompt overlay",
+      "hot": true,
+      "isNew": true,
+      "c1": "#38BDF8",
+      "c2": "#10B981",
+      "glyph": "⌘",
+      "bpm": 136,
+      "overlayPng": "",
+      "look": {
+        "contrast": 1.26,
+        "sat": 1.36,
+        "warm": -0.16,
+        "vig": 0.38,
+        "tint": "#38BDF8",
+        "tintAmt": 0.1
+      },
+      "textCards": [
+        {
+          "main": "RENDERING 2027...",
+          "sub": "AI LAB // ACTIVE",
+          "startFrac": 0.03,
+          "endFrac": 0.44,
+          "style": "hud",
+          "color": "#38BDF8",
+          "accent": "#10B981",
+          "pos": "top"
+        },
+        {
+          "main": "BEYOND HUMAN",
+          "sub": "Crafted in VEDVEP",
+          "startFrac": 0.46,
+          "endFrac": 0.96,
+          "style": "neon",
+          "color": "#FFFFFF",
+          "accent": "#38BDF8",
+          "pos": "center"
+        }
+      ],
+      "shots": [
+        {
+          "srcMs": 1150,
+          "zoom": "snap",
+          "za": 0.22,
+          "zh": [
+            0.25,
+            0.72
+          ],
+          "glitch": "distortion",
+          "ga": 0.46,
+          "gh": [
+            0.25,
+            0.72
+          ],
+          "gMs": 160,
+          "flash": "tint",
+          "fh": [
+            0.25
+          ],
+          "fs": 0.26,
+          "fRgb": "#38BDF8",
+          "fMs": 100,
+          "tin": "glitch",
+          "tinMs": 110,
+          "tout": "rgb",
+          "toutMs": 110
+        }
+      ]
+    },
+    {
+      "id": 9015,
+      "name": "Sunset Drive Lo-Fi",
+      "cls": "n_mus27",
+      "desc": "Golden-hour peach haze with dreamy slow-mo & late-night vibe",
+      "hot": true,
+      "isNew": true,
+      "c1": "#FB923C",
+      "c2": "#A855F7",
+      "glyph": "☀",
+      "bpm": 96,
+      "overlayPng": "",
+      "look": {
+        "contrast": 1.16,
+        "sat": 1.26,
+        "warm": 0.2,
+        "vig": 0.32,
+        "tint": "#FB923C",
+        "tintAmt": 0.09
+      },
+      "textCards": [
+        {
+          "main": "GOLDEN HOUR",
+          "sub": "LATE DRIVE • 2027",
+          "startFrac": 0.04,
+          "endFrac": 0.48,
+          "style": "minimal",
+          "color": "#FEF3C7",
+          "accent": "#FB923C",
+          "pos": "top"
+        },
+        {
+          "main": "Khamosh raat, gehri dhun, aur apna safar",
+          "sub": "Pure peace",
+          "startFrac": 0.5,
+          "endFrac": 0.96,
+          "style": "shayari",
+          "color": "#FFFFFF",
+          "accent": "#FB923C",
+          "pos": "lower"
+        }
+      ],
+      "shots": [
+        {
+          "srcMs": 1750,
+          "zoom": "out",
+          "za": 0.11,
+          "blur": 5.0,
+          "flash": "tint",
+          "fh": [
+            0.5
+          ],
+          "fs": 0.18,
+          "fRgb": "#FB923C",
+          "fMs": 220,
+          "tin": "fade",
+          "tinMs": 260,
+          "tout": "fade",
+          "toutMs": 260,
+          "spd": [
+            {
+              "t": 0.0,
+              "v": 0.85
+            },
+            {
+              "t": 0.55,
+              "v": 0.52
+            },
+            {
+              "t": 1.0,
+              "v": 0.95
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
