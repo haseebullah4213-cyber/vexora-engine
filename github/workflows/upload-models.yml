@@ -1,0 +1,24 @@
+name: Upload models
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download, verify, upload
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          H=https://huggingface.co
+          curl -fLO $H/momoapps/optimix-models/resolve/main/realesr-general-x4v3.onnx
+          curl -fLO $H/tomfl/obscura-models/resolve/main/nafnet-sidd-w32-fp16.onnx
+          curl -fLO $H/opencv/deblurring_nafnet/resolve/main/deblurring_nafnet_2025may.onnx
+          curl -fLO $H/razordvrz/LUTwithBGrid-ONNX/resolve/main/lutwithbgrid_fivek.onnx
+          sha256sum -c <<EOF
+          7b10e80021ec3e0ff35017ae5022791879d93a799b2e201e1010a37510202266  realesr-general-x4v3.onnx
+          74bb136d6e78ebab8490c7db29b5bda37c270bd382a03990c66d9cc17271f581  nafnet-sidd-w32-fp16.onnx
+          07263f416febecce10193dd648e950b22e397cf521eedab1a114ef77b2bc9587  deblurring_nafnet_2025may.onnx
+          a07428e5cfa9c3db8e8ebdfd8a90ad7240e4d31a2260b45468ba17ebd3ebe561  lutwithbgrid_fivek.onnx
+          EOF
+          gh release upload models-v1 *.onnx --clobber --repo "$GITHUB_REPOSITORY"
