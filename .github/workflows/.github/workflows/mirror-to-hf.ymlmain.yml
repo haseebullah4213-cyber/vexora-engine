@@ -1,0 +1,73 @@
+name: Mirror Models to Hugging Face
+on:
+  workflow_dispatch:
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Install huggingface_hub
+        run: pip install -q huggingface_hub requests
+
+      - name: Copy 19 models from GitHub Release to Hugging Face
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          REPO_ID: khasree/vedvep-models
+        run: |
+          python3 - << 'EOF'
+          import os, requests
+          from huggingface_hub import HfApi
+
+          GITHUB_BASE = "https://github.com/haseebullah4213-cyber/vexora-engine/releases/download/models-v1"
+          MODELS = [
+              "realesr-general-x4v3.onnx",
+              "winkoo_face_restore.onnx",
+              "winkoo_deflicker_net.onnx",
+              "nafnet-sidd-w32-fp16.onnx",
+              "deblurring_nafnet_2025may.onnx",
+              "lutwithbgrid_fivek.onnx",
+              "winkoo_realesrgan_x4.onnx",
+              "winkoo_depth_relight.onnx",
+              "winkoo_bisenet_face_hair.onnx",
+              "winkoo_animegan_v2.onnx",
+              "rvm_mnv3_fp32.onnx",
+              "winkoo_lama_fp32.onnx",
+              "winkoo_rife_lite.onnx",
+              "winkoo_uvr_mdx_vocals.onnx",
+              "ggml-base-q5_1.bin",
+              "ggml-tiny.bin",
+              "ggml-base.bin",
+              "ggml-small-q5_1.bin",
+              "ggml-large-v3-turbo-q5_0.bin",
+          ]
+
+          api = HfApi(token=os.environ["HF_TOKEN"].strip())
+          repo_id = os.environ["REPO_ID"]
+          api.create_repo(repo_id=repo_id, repo_type="model", private=False, exist_ok=True)
+
+          ok, failed = 0, []
+          for i, fname in enumerate(MODELS, 1):
+              url = f"{GITHUB_BASE}/{fname}"
+              local = f"/tmp/{fname}"
+              try:
+                  print(f"[{i}/{len(MODELS)}] {fname} -> downloading...")
+                  with requests.get(url, stream=True, timeout=180, allow_redirects=True) as r:
+                      r.raise_for_status()
+                      with open(local, "wb") as f:
+                          for chunk in r.iter_content(chunk_size=1024 * 1024):
+                              if chunk:
+                                  f.write(chunk)
+                  api.upload_file(path_or_fileobj=local, path_in_repo=fname, repo_id=repo_id, repo_type="model")
+                  os.remove(local)
+                  ok += 1
+                  print(f"    UPLOADED: {fname}")
+              except Exception as e:
+                  failed.append(f"{fname}: {e}")
+                  if os.path.exists(local):
+                      os.remove(local)
+                  print(f"    FAILED: {fname} -> {e}")
+
+          print(f"\nDONE: {ok}/{len(MODELS)} uploaded to https://huggingface.co/{repo_id}")
+          if failed:
+              print("FAILED:\n" + "\n".join(failed))
+          EOF
